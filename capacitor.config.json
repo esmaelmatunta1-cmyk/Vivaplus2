@@ -1,0 +1,13 @@
+{
+  "appId": "com.esmaelmatunta.vivaplus.app",
+  "appName": "VIVA+",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#070b17",
+    "allowMixedContent": false
+  }
+}

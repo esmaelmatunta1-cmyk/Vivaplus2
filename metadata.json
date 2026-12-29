@@ -1,0 +1,6 @@
+{
+  "name": "VIVA+",
+  "description": "Aplicativo completo em português com jogos sem internet, criação de imagens e música, desporto, notícias na hora, conversa IA e ajuda na escola.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
